@@ -22,6 +22,7 @@ class KtestStack(Stack):
             self,
             "SourceStream",
             stream_name="ktest-source-stream",
+            removal_policy=RemovalPolicy.DESTROY,
         )
 
         # Firehose Delivery Stream (Alpha API)
