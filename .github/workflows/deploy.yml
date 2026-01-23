@@ -3,8 +3,6 @@ name: Deploy CDK Stack
 on:
   push:
     branches: [main]
-  pull_request:
-    branches: [main]
 
 permissions:
   id-token: write
@@ -37,9 +35,5 @@ jobs:
           role-to-assume: arn:aws:iam::407461997746:role/github-actions-Role-56IHHM969DKJ
           aws-region: eu-west-2
 
-      - name: CDK Synth
-        run: uv run cdk synth
-
       - name: CDK Deploy
-        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
         run: uv run cdk deploy --require-approval never
