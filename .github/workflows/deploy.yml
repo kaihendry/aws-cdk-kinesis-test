@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]
 
+concurrency:
+  group: cdk-deploy-${{ github.repository }}
+  cancel-in-progress: false
+
 permissions:
   id-token: write
   contents: read
