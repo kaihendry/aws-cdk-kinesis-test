@@ -1,6 +1,6 @@
 version = 1
 revision = 3
-requires-python = ">=3.11"
+requires-python = ">=3.14"
 
 [[package]]
 name = "attrs"
@@ -13,16 +13,16 @@ wheels = [
 
 [[package]]
 name = "aws-cdk-asset-awscli-v1"
-version = "2.2.242"
+version = "2.2.261"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jsii" },
     { name = "publication" },
     { name = "typeguard" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/84/66/095e92652c175a9c18c98bc358db2c5957897245053fb5d0988c908be355/aws_cdk_asset_awscli_v1-2.2.242.tar.gz", hash = "sha256:a957d679a118f4375307ed90b9aed7127c5c1402989438060eae4ab29ab0d13f", size = 19284036, upload-time = "2025-06-23T17:42:03.275Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/eb/16/631236fcd1266975c396536ee98f4ebbb3e151584a757267757c0ca8dbd5/aws_cdk_asset_awscli_v1-2.2.261.tar.gz", hash = "sha256:d87d2a2ca1466a8ac494f5dc170d2a15678f92aeae3015bc39dbaf19830a5dd2", size = 20207841, upload-time = "2026-01-12T19:20:13.523Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7a/ca/0415b7387c776c0a82a153fe75573e78cbbf1a71d4475636393f5ecfc649/aws_cdk_asset_awscli_v1-2.2.242-py3-none-any.whl", hash = "sha256:d1001bf56a12f7d1162d4211003d1e8f72a213159465e2d0e1c598cc0ea44aad", size = 19282441, upload-time = "2025-06-23T17:42:00.381Z" },
+    { url = "https://files.pythonhosted.org/packages/4f/ad/166e6a56bd9943a935f6b2d9e0841710ab1ad3a81b16a87fc972ddedfce7/aws_cdk_asset_awscli_v1-2.2.261-py3-none-any.whl", hash = "sha256:cde1bf3ad6bd0164f031a452b115b8679524feaa892b3c7cb8ab877f81d0325a", size = 20206371, upload-time = "2026-01-12T19:20:10.686Z" },
 ]
 
 [[package]]
@@ -40,39 +40,6 @@ wheels = [
 ]
 
 [[package]]
-name = "aws-cdk-aws-kinesisfirehose-alpha"
-version = "2.180.0a0"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "aws-cdk-lib" },
-    { name = "constructs" },
-    { name = "jsii" },
-    { name = "publication" },
-    { name = "typeguard" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/e1/f3/e4abac455ad8f8a996b9189244be0f5715878ef404b112d6228bad316716/aws_cdk_aws_kinesisfirehose_alpha-2.180.0a0.tar.gz", hash = "sha256:5f3674f47ea5e234575d47597f9767340f0e496705ef9395b613662cfc55558f", size = 127683, upload-time = "2025-02-21T06:05:21.653Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/ab/d9/1c5184fbf5ac95d668f00b23ed2deb30c66a14d5c527b6f6994deb41b9d3/aws_cdk.aws_kinesisfirehose_alpha-2.180.0a0-py3-none-any.whl", hash = "sha256:6b1749a1505ba6ca0a90705dc06cf8573b0771c9589aa7eed09ca5e3fbb04304", size = 118559, upload-time = "2025-02-21T06:04:22.615Z" },
-]
-
-[[package]]
-name = "aws-cdk-aws-kinesisfirehose-destinations-alpha"
-version = "2.180.0a0"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "aws-cdk-aws-kinesisfirehose-alpha" },
-    { name = "aws-cdk-lib" },
-    { name = "constructs" },
-    { name = "jsii" },
-    { name = "publication" },
-    { name = "typeguard" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/6a/57/5126fc36f5912a7b7a6bebc3995096f33e26505e6b44f4f3dd94ddf54e9c/aws_cdk_aws_kinesisfirehose_destinations_alpha-2.180.0a0.tar.gz", hash = "sha256:88f97abd9791100136299c4b904b04aa13712209668b3fa6cf974f4eb27d1e0e", size = 59339, upload-time = "2025-02-21T06:05:22.534Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/cf/a5/d1e5b868d8721f1ccb25539d74f55acc1b02a3b214f00137cf4540605ca0/aws_cdk.aws_kinesisfirehose_destinations_alpha-2.180.0a0-py3-none-any.whl", hash = "sha256:0159b591303450c2ed975710d812903a33a669c873aea47a377c387cc008ec65", size = 58461, upload-time = "2025-02-21T06:04:24.583Z" },
-]
-
-[[package]]
 name = "aws-cdk-cli"
 version = "2.1102.0"
 source = { registry = "https://pypi.org/simple" }
@@ -80,21 +47,21 @@ sdist = { url = "https://files.pythonhosted.org/packages/88/70/4b7a5aa459d5c500a
 
 [[package]]
 name = "aws-cdk-cloud-assembly-schema"
-version = "39.2.20"
+version = "48.20.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jsii" },
     { name = "publication" },
     { name = "typeguard" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ac/a5/929cf149f9224c42cec11b835361d371faeaedfcac17453f2aeb02c5783a/aws_cdk_cloud_assembly_schema-39.2.20.tar.gz", hash = "sha256:e110b22f961d15c25a9099590375280c0b45637c8325ade9b570a0ef11e6e907", size = 188301, upload-time = "2025-02-10T00:25:58.23Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a7/b5/1ce2f6bff913ca8c94a001b84290ec4ce3729f54a3af0e3ff0edb303ac20/aws_cdk_cloud_assembly_schema-48.20.0.tar.gz", hash = "sha256:229aa136c26b71b0a82b5a32658eabcd30e344f7e136315fdb6e3de8ef523bfa", size = 208109, upload-time = "2025-11-19T12:19:48.206Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/54/62/8d34bd0750a2ad9e6d59548119c0230274c225b0a7d0340be1db8d831753/aws_cdk.cloud_assembly_schema-39.2.20-py3-none-any.whl", hash = "sha256:7b1ab0593fbfaac4ff0d5d0aa6a3b54185e0286f4aa68376557cac2d50c59183", size = 187292, upload-time = "2025-02-10T00:25:55.559Z" },
+    { url = "https://files.pythonhosted.org/packages/13/08/17a35f0b668451484f2254f5e50a0105958bffe90da11c41b7629972e6a9/aws_cdk_cloud_assembly_schema-48.20.0-py3-none-any.whl", hash = "sha256:f5b6cf661cac8690add9461de13aeae3f3742eec71c066032bd045b08d0b7c3e", size = 207669, upload-time = "2025-11-19T12:19:46.614Z" },
 ]
 
 [[package]]
 name = "aws-cdk-lib"
-version = "2.180.0"
+version = "2.235.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aws-cdk-asset-awscli-v1" },
@@ -105,9 +72,9 @@ dependencies = [
     { name = "publication" },
     { name = "typeguard" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/47/22/38b34c7615303fbf190d87597092ee29620d7d0be9f2b4ee9cf7e4069426/aws_cdk_lib-2.180.0.tar.gz", hash = "sha256:28ba2c75bd55886eb5e686c58be656c9ab29b895f774f9129eaa3255ffcd6b42", size = 39690942, upload-time = "2025-02-21T06:05:46.255Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/21/c2/0a7b29684e92e75a45770e44b14ca047c3022bbfb11405a5754e68f1ad45/aws_cdk_lib-2.235.1.tar.gz", hash = "sha256:88cf58c909ec03a4f7201cabc76b9e389d45eae6ebe9d6ba7f6473f64076cd15", size = 47175338, upload-time = "2026-01-19T14:26:22.349Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/68/20/fa2466a733de54b08ddb7b286a34bdbcf96fe135997562e261cf27bc060f/aws_cdk_lib-2.180.0-py3-none-any.whl", hash = "sha256:5700a84dc4c2c6d323e596119fb4100e66aef6265a4d984bbe2e9341174d048b", size = 39970960, upload-time = "2025-02-21T06:04:56.478Z" },
+    { url = "https://files.pythonhosted.org/packages/d5/d5/b4da4817ff512bc06b3aefe7027dc4548deee6e8472f079e8baf93f5a98b/aws_cdk_lib-2.235.1-py3-none-any.whl", hash = "sha256:ce3a6a83d52c0fd6b24a803d059dcae7326036e8a9dd5c8281eccb43d215c78d", size = 47823538, upload-time = "2026-01-19T14:25:46.33Z" },
 ]
 
 [[package]]
@@ -187,8 +154,6 @@ name = "ktest"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
-    { name = "aws-cdk-aws-kinesisfirehose-alpha" },
-    { name = "aws-cdk-aws-kinesisfirehose-destinations-alpha" },
     { name = "aws-cdk-lib" },
     { name = "constructs" },
 ]
@@ -201,16 +166,14 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "aws-cdk-aws-kinesisfirehose-alpha", specifier = "==2.180.0a0" },
-    { name = "aws-cdk-aws-kinesisfirehose-destinations-alpha", specifier = "==2.180.0a0" },
-    { name = "aws-cdk-lib", specifier = "==2.180.0" },
-    { name = "constructs", specifier = ">=10.0.0,<11.0.0" },
+    { name = "aws-cdk-lib", specifier = ">=2.235.1" },
+    { name = "constructs", specifier = ">=10.4.5,<11.0.0" },
 ]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "aws-cdk-cli", specifier = ">=2.180.0" },
-    { name = "pytest", specifier = ">=7.0.0" },
+    { name = "aws-cdk-cli", specifier = ">=2.1102.0" },
+    { name = "pytest", specifier = ">=9.0.2" },
 ]
 
 [[package]]

@@ -1,8 +1,7 @@
 from aws_cdk import Stack, RemovalPolicy
 from aws_cdk import aws_kinesis as kinesis
 from aws_cdk import aws_s3 as s3
-import aws_cdk.aws_kinesisfirehose_alpha as firehose
-import aws_cdk.aws_kinesisfirehose_destinations_alpha as destinations
+from aws_cdk import aws_kinesisfirehose as firehose
 from constructs import Construct
 
 
@@ -30,5 +29,5 @@ class KtestStack(Stack):
             self,
             "DeliveryStream",
             source=firehose.KinesisStreamSource(source_stream),
-            destination=destinations.S3Bucket(bucket),
+            destination=firehose.S3Bucket(bucket),
         )
