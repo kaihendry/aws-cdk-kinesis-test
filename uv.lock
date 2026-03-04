@@ -41,9 +41,9 @@ wheels = [
 
 [[package]]
 name = "aws-cdk-cli"
-version = "2.1102.0"
+version = "2.1109.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/88/70/4b7a5aa459d5c500ab160a036a3f0a351779717167814820d3ae9c916649/aws_cdk_cli-2.1102.0.tar.gz", hash = "sha256:6765f9f76fb3acfa1a89d367e5fb771f4128c90779d988500bd9ba5b610aee46", size = 6663187, upload-time = "2026-01-22T18:11:50.38Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/26/12/c47bd06eeb028292d1a918bb2243ed3c20c99a912fb24bea9d7e7b699468/aws_cdk_cli-2.1109.0.tar.gz", hash = "sha256:ccd0f5394ab312d758987317eeea257b11a84915240ffffd5153d41c91a02678", size = 6716675, upload-time = "2026-03-04T12:19:04.623Z" }
 
 [[package]]
 name = "aws-cdk-cloud-assembly-schema"
